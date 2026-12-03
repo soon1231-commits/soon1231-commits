@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Soon 👋
 
-<!--
-**soon1231-commits/soon1231-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我是一位深耕於**製造業**的技術與專案推動者，目前專注於**智慧製造（Smart Manufacturing）**的技術研發與落地應用。
 
-Here are some ideas to get you started:
+#### 🏭 專注領域 (Focus Areas)
+- **工業物聯網 (IIoT)**：設備聯網、感測器數據採集與機台狀態監控
+- **智慧工廠與自動化**：產線數據視覺化、製程優化與異常預警
+- **OT 與 IT 系統整合**：打通現場設備與管理系統的數據流
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ 目前使用的技術與工具 (Tech Stack)
+- **程式語言**：Python / SQL / C# *(可依你實際使用的修改)*
+- **數據與通訊**：MQTT / OPC UA / Grafana / Docker *(可依實際情況增減)*
+
+#### 🌱 近期目標 (Current Goals)
+- 持續深化產線數據分析與 AI 應用能力
+- 累積開源專案與技術實作紀錄
